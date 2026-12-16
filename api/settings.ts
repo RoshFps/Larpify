@@ -6,7 +6,7 @@
 // KV_REST_API_URL / KV_REST_API_TOKEN (or the UPSTASH_REDIS_* equivalents).
 
 import { MAX_DOCUMENT_BYTES, parseSyncDocument } from '../src/sync/shape.js';
-import { guarded, json, redis, spotifyUserId, storageConfigured } from './_shared.js';
+import { guarded, json, readRequestBodyLimited, RequestBodyTooLargeError, redis, spotifyUserId, storageConfigured } from './_shared.js';
 
 async function handle(request: Request): Promise<Response> {
   if (!storageConfigured) return json({ error: 'Sync storage is not configured.' }, 501);
@@ -22,8 +22,13 @@ async function handle(request: Request): Promise<Response> {
     return doc ? json(doc) : json({ error: 'Nothing saved yet.' }, 404);
   }
 
-  const raw = await request.text();
-  if (raw.length > MAX_DOCUMENT_BYTES) return json({ error: 'Too large.' }, 413);
+  let raw: string;
+  try {
+    raw = await readRequestBodyLimited(request, MAX_DOCUMENT_BYTES);
+  } catch (error) {
+    if (error instanceof RequestBodyTooLargeError) return json({ error: 'Too large.' }, 413);
+    return json({ error: 'Invalid request body.' }, 400);
+  }
   let incoming;
   try {
     incoming = parseSyncDocument(JSON.parse(raw));
