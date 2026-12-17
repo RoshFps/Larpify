@@ -19,6 +19,9 @@ export function useSettingsSync(settings: Settings, applyRemote: (doc: SyncDocum
   // The updatedAt the server is known to have, so we don't echo back what we just pulled.
   const serverAtRef = useRef(0);
   const disabledRef = useRef(false);
+  // Bumped when a push fails, so the next successful pull sends the edit again.
+  const failedPushRef = useRef(false);
+  const [retry, setRetry] = useState(0);
 
   useEffect(() => {
     settingsRef.current = settings;
@@ -33,9 +36,14 @@ export function useSettingsSync(settings: Settings, applyRemote: (doc: SyncDocum
         .then((doc) => {
           if (cancelled) return;
           setStatus('synced');
-          if (!doc) return;
-          serverAtRef.current = Math.max(serverAtRef.current, doc.updatedAt);
-          applyRemote(doc);
+          if (doc) {
+            serverAtRef.current = Math.max(serverAtRef.current, doc.updatedAt);
+            applyRemote(doc);
+          }
+          if (failedPushRef.current) {
+            failedPushRef.current = false;
+            setRetry((n) => n + 1);
+          }
         })
         .catch((err) => {
           if (cancelled) return;
@@ -73,12 +81,13 @@ export function useSettingsSync(settings: Settings, applyRemote: (doc: SyncDocum
             disabledRef.current = true;
             setStatus('off');
           } else {
+            failedPushRef.current = true;
             setStatus('offline');
           }
         });
     }, PUSH_DEBOUNCE_MS);
     return () => window.clearTimeout(id);
-  }, [settings.updatedAt]);
+  }, [settings.updatedAt, retry]);
 
   return status;
 }
