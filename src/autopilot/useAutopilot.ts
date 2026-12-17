@@ -44,6 +44,7 @@ export function useAutopilot({ settings, deviceId, localStateKey }: Options): Au
   const lastTickRef = useRef<number | null>(null);
   const mixCacheRef = useRef<{ key: string; uris: string[]; builtAt: number } | null>(null);
   const tickingRef = useRef(false);
+  const pollFailedRef = useRef(false);
 
   useLayoutEffect(() => {
     settingsRef.current = settings;
@@ -116,6 +117,11 @@ export function useAutopilot({ settings, deviceId, localStateKey }: Options): Au
       const playback = await getPlaybackState();
       const now = Date.now();
       setRemote(playback);
+      // Spotify answered, so an earlier "lost contact" message is out of date.
+      if (pollFailedRef.current) {
+        pollFailedRef.current = false;
+        setError(null);
+      }
 
       const ours = deviceRef.current;
       const previousTick = lastTickRef.current;
@@ -149,7 +155,10 @@ export function useAutopilot({ settings, deviceId, localStateKey }: Options): Au
       if (decision === 'stop' && ours) await pauseDevice(ours);
     } catch (err) {
       // AuthError signs the user out elsewhere; anything else is worth showing.
-      if (!(err instanceof AuthError)) setError(err instanceof Error ? err.message : 'Lost contact with Spotify.');
+      if (!(err instanceof AuthError)) {
+        pollFailedRef.current = true;
+        setError(err instanceof Error ? err.message : 'Lost contact with Spotify.');
+      }
     } finally {
       tickingRef.current = false;
     }
