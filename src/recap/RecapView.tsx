@@ -277,6 +277,8 @@ function formatMinutes(minutes: number): string {
 
 function Predictor({ recap }: { recap: Recap }) {
   const [daily, setDaily] = useState(() => readJson<number>(DAILY_KEY) ?? 120);
+  // What is in the box while typing; the limits are applied when you leave it.
+  const [dailyText, setDailyText] = useState(() => String(daily));
   const [kind, setKind] = useState<'artist' | 'track'>('artist');
   const list = kind === 'artist' ? recap.artists : recap.tracks;
   const contenders = list.slice(TOP);
@@ -340,10 +342,19 @@ function Predictor({ recap }: { recap: Recap }) {
           min={10}
           max={1440}
           step={10}
-          value={daily}
+          value={dailyText}
           onChange={(e) => {
-            const next = Math.min(1440, Math.max(10, Number(e.target.value) || 120));
+            setDailyText(e.target.value);
+            const typed = Number(e.target.value);
+            if (typed >= 10 && typed <= 1440) {
+              setDaily(typed);
+              writeJson(DAILY_KEY, typed);
+            }
+          }}
+          onBlur={() => {
+            const next = Math.min(1440, Math.max(10, Number(dailyText) || 120));
             setDaily(next);
+            setDailyText(String(next));
             writeJson(DAILY_KEY, next);
           }}
         />
