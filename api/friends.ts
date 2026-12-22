@@ -49,8 +49,9 @@ async function handle(request: Request): Promise<Response> {
     if (!code) return json({ error: 'That code doesn’t look right.' }, 400);
 
     const rateKey = `larpify:rl:recap:${userId}`;
+    // Create the window with its expiry in one step, so a failed EXPIRE can't leave a counter that never resets.
+    await redis(['SET', rateKey, 0, 'EX', 3600, 'NX']);
     const count = Number(await redis(['INCR', rateKey]));
-    if (count === 1) await redis(['EXPIRE', rateKey, 3600]);
     if (count > MAX_LOOKUPS_PER_HOUR) return json({ error: 'Too many tries. Wait a bit and try again.' }, 429);
 
     const owner = await redis(['GET', ownerOfKey(code)]);
