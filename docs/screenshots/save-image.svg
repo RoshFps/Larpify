@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 672" width="1100" height="672" role="img" aria-label="Larpify Recap page with the Save as image button"><title>Larpify Recap page with the Save as image button</title><style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;white-space:pre}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style><rect width="1100" height="672" fill="#000000"/><rect x="0" y="0" width="1100" height="760" fill="#000000"/>
+<rect x="8" y="8" width="300" height="281" rx="8" fill="#121212"/>
+<svg width="28" height="28" viewBox="0 0 32 32" fill="rgb(30, 215, 96)" stroke="none" x="32" y="30.5"><circle cx="16" cy="16" r="16" fill="rgb(30, 215, 96)" stroke="none" stroke-width="1px" font-size="22px"/><path d="M11 9.5v13M16 7v18M21 11.5v9" stroke="rgb(0, 0, 0)" stroke-width="3px" stroke-linecap="round" fill="rgb(30, 215, 96)" font-size="22px"/></svg>
+<text x="70" y="52.2" font-size="22" font-weight="800" fill="#ffffff" textLength="71">Larpify</text>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(179, 179, 179)" stroke="none" x="32" y="85"><path d="M12 3.2 2.5 10.6V21h7v-6h5v6h7V10.6L12 3.2Zm7.5 15.8h-3v-6h-9v6h-3v-7.4L12 5.7l7.5 5.9V19Z" fill="rgb(179, 179, 179)" stroke="none" stroke-width="1px" font-size="16px"/></svg>
+<text x="74" y="102.1" font-size="16" font-weight="700" fill="#b3b3b3" textLength="44.1">Home</text>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(179, 179, 179)" stroke="none" x="32" y="125"><path d="M3 21V3h2v18H3Zm5 0V3h2v18H8Zm5.3-.1-.1-17.6 1.9-.6 6.4 17.1-1.9.7-5.3-14.3v14.7h-1Z" fill="rgb(179, 179, 179)" stroke="none" stroke-width="1px" font-size="16px"/></svg>
+<text x="74" y="142.1" font-size="16" font-weight="700" fill="#b3b3b3" textLength="60.6">Playlists</text>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(179, 179, 179)" stroke="none" x="32" y="165"><path d="M12 2a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4Zm2 9a2 2 0 0 1-4 0V6a2 2 0 0 1 4 0v5Zm4.9 0a6.9 6.9 0 0 1-5.9 6.8V21h-2v-3.2A6.9 6.9 0 0 1 5.1 11h2a4.9 4.9 0 0 0 9.8 0h2Z" fill="rgb(179, 179, 179)" stroke="none" stroke-width="1px" font-size="16px"/></svg>
+<text x="74" y="182.1" font-size="16" font-weight="700" fill="#b3b3b3" textLength="49.5">Artists</text>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(255, 255, 255)" stroke="none" x="32" y="205"><path d="M4 20V10h3v10H4Zm6.5 0V4h3v16h-3ZM17 20v-7h3v7h-3Z" fill="rgb(255, 255, 255)" stroke="none" stroke-width="1px" font-size="16px"/></svg>
+<text x="74" y="222.1" font-size="16" font-weight="700" fill="#ffffff" textLength="46.1">Recap</text>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(179, 179, 179)" stroke="none" x="32" y="245"><path d="M10 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm0 8c3.3 0 7 1.6 7 4.5V21H3v-2.5C3 15.6 6.7 14 10 14Zm0 2c-2.7 0-4.8 1.2-5 2.5V19h10v-.5c-.2-1.3-2.3-2.5-5-2.5Zm9-9h2v2h2v2h-2v2h-2v-2h-2V9h2V7Z" fill="rgb(179, 179, 179)" stroke="none" stroke-width="1px" font-size="16px"/></svg>
+<text x="74" y="262.1" font-size="16" font-weight="700" fill="#b3b3b3" textLength="53.9">Friends</text>
+<rect x="8" y="297" width="300" height="383" rx="8" fill="#121212"/>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="rgb(179, 179, 179)" stroke="none" x="28" y="313"><path d="M3 21V3h2v18H3Zm5 0V3h2v18H8Zm5.3-.1-.1-17.6 1.9-.6 6.4 17.1-1.9.7-5.3-14.3v14.7h-1Z" fill="rgb(179, 179, 179)" stroke="none" stroke-width="1px" font-size="16px"/></svg>
+<text x="64" y="330.1" font-size="16" font-weight="700" fill="#b3b3b3" textLength="89.4">Your Library</text>
+<rect x="16" y="349" width="284" height="64" rx="6" fill="#2a2a2a"/>
+<rect x="24" y="357" width="48" height="48" rx="4" fill="#9e2e2e"/>
+<text x="84" y="375.6" font-size="16" fill="#1ed760" textLength="116.6">Late Night Drive</text>
+<text x="84" y="397.9" font-size="14" fill="#b3b3b3" textLength="50.8">Playlist ·</text>
+<text x="138.2" y="397.9" font-size="14" fill="#b3b3b3" textLength="46.2">Roshan</text>
+<rect x="24" y="421" width="48" height="48" rx="4" fill="#9e792e"/>
+<text x="84" y="439.6" font-size="16" fill="#ffffff" textLength="99.6">Gym Rotation</text>
+<text x="84" y="461.9" font-size="14" fill="#b3b3b3" textLength="50.8">Playlist ·</text>
+<text x="138.2" y="461.9" font-size="14" fill="#b3b3b3" textLength="46.2">Roshan</text>
+<rect x="24" y="485" width="48" height="48" rx="4" fill="#799e2e"/>
+<text x="84" y="503.6" font-size="16" fill="#ffffff" textLength="80.8">Lo-fi Focus</text>
+<text x="84" y="525.9" font-size="14" fill="#b3b3b3" textLength="50.8">Playlist ·</text>
+<text x="138.2" y="525.9" font-size="14" fill="#b3b3b3" textLength="46.2">Roshan</text>
+<rect x="24" y="549" width="48" height="48" rx="4" fill="#2e9e2e"/>
+<text x="84" y="567.6" font-size="16" fill="#ffffff" textLength="125">Throwbacks 2016</text>
+<text x="84" y="589.9" font-size="14" fill="#b3b3b3" textLength="50.8">Playlist ·</text>
+<text x="138.2" y="589.9" font-size="14" fill="#b3b3b3" textLength="46.2">Roshan</text>
+<rect x="24" y="613" width="48" height="48" rx="4" fill="#2e9e79"/>
+<text x="84" y="631.6" font-size="16" fill="#ffffff" textLength="70.5">Rainy Day</text>
+<text x="84" y="653.9" font-size="14" fill="#b3b3b3" textLength="50.8">Playlist ·</text>
+<text x="138.2" y="653.9" font-size="14" fill="#b3b3b3" textLength="46.2">Roshan</text>
+<linearGradient id="g38" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a2a"/><stop offset="1" stop-color="#121212"/></linearGradient><rect x="316" y="8" width="776" height="672" rx="8" fill="url(#g38)"/>
+<rect x="946.9" y="24" width="32" height="32" rx="16" fill="#9e2e9e"/>
+<rect x="986.9" y="24" width="81.1" height="32" rx="16" fill="#000000" fill-opacity="0.6"/>
+<text x="1002.9" y="44.9" font-size="14" font-weight="700" fill="#b3b3b3" textLength="49.1">Log out</text>
+<text x="340" y="94" font-size="13" font-weight="700" fill="#b3b3b3" textLength="71.7">Experiment</text>
+<text x="340" y="145.7" font-size="52" font-weight="800" fill="#ffffff" textLength="102">Your</text>
+<text x="452.1" y="145.7" font-size="52" font-weight="800" fill="#ffffff" textLength="117.2">2026</text>
+<text x="579.4" y="145.7" font-size="52" font-weight="800" fill="#ffffff" textLength="367.5">recap, predicted</text>
+<text x="340" y="181.8" font-size="16" fill="#b3b3b3" textLength="696.1">A guess from your top artists and songs over the last 4 weeks, 6 months and year. Spotify doesn't</text>
+<text x="340" y="205.8" font-size="16" fill="#b3b3b3" textLength="484.4">publish how its recap works, so treat this as a forecast, not a spoiler.</text>
+<rect x="340" y="235.2" width="8" height="8" rx="4" fill="#1ed760"/>
+<text x="356" y="244.1" font-size="14" fill="#b3b3b3" textLength="174.3">Updated once a day · last at</text>
+<text x="533.8" y="244.1" font-size="14" fill="#b3b3b3" textLength="52.5">4:20 PM</text>
+<text x="589.7" y="244.1" font-size="14" fill="#b3b3b3" textLength="264.1">· arrows show changes since your last visit</text>
+<rect x="340.5" y="270.2" width="128.3" height="35" rx="18" fill="none" stroke="#8a8a8a" stroke-width="1"/>
+<text x="359" y="292.6" font-size="14" font-weight="700" fill="#ffffff" textLength="91.3">Save as image</text>
+<text x="483.3" y="292.6" font-size="14" fill="#b3b3b3" textLength="266.2">Made on your device. Nothing is uploaded.</text>
+<rect x="340" y="325.7" width="352" height="752" rx="8" fill="#1f1f1f"/>
+<text x="364" y="371.6" font-size="24" font-weight="800" fill="#ffffff" textLength="113.6">Top artists</text>
+<text x="367.1" y="447.5" font-size="28" font-weight="800" fill="#ffffff" style="font-variant-numeric:tabular-nums" textLength="17.8">1</text>
+<rect x="400" y="401.7" width="72" height="72" rx="36" fill="#792e9e"/>
+<text x="484" y="434.2" font-size="20" font-weight="700" fill="#ffffff" textLength="94.8">FKA twigs</text>
+<text x="484" y="457.6" font-size="14" fill="#b3b3b3" textLength="34.6">Artist</text>
+<text x="647.5" y="441.9" font-size="12" font-weight="700" fill="#1ed760" textLength="12.5">▲</text>
+<text x="662.9" y="441.9" font-size="12" font-weight="700" fill="#1ed760" textLength="5.1">1</text>
+<text x="369.6" y="520.7" font-size="20" font-weight="800" fill="#b3b3b3" style="font-variant-numeric:tabular-nums" textLength="12.7">2</text>
+<rect x="400" y="489.7" width="48" height="48" rx="24" fill="#2e799e"/>
+<text x="460" y="508.3" font-size="16" font-weight="700" fill="#ffffff" textLength="92.6">Frank Ocean</text>
+<text x="460" y="530.6" font-size="14" fill="#b3b3b3" textLength="34.6">Artist</text>
+<text x="647.5" y="517.9" font-size="12" font-weight="700" fill="#f3727f" textLength="12.6">▼</text>
+<text x="662.9" y="517.9" font-size="12" font-weight="700" fill="#f3727f" textLength="5.1">1</text>
+<text x="369.6" y="584.7" font-size="20" font-weight="800" fill="#b3b3b3" style="font-variant-numeric:tabular-nums" textLength="12.7">3</text>
+<rect x="400" y="553.7" width="48" height="48" rx="24" fill="#2e2e9e"/>
+<text x="460" y="572.3" font-size="16" font-weight="700" fill="#ffffff" textLength="84.9">Fred again..</text>
+<text x="460" y="594.6" font-size="14" fill="#b3b3b3" textLength="34.6">Artist</text>
+<text x="661.4" y="581.9" font-size="12" font-weight="700" fill="#8a8a8a" textLength="6.6">–</text>
+<text x="369.6" y="648.7" font-size="20" font-weight="800" fill="#b3b3b3" style="font-variant-numeric:tabular-nums" textLength="12.7">4</text>
+<rect x="400" y="617.7" width="48" height="48" rx="24" fill="#539e2e"/>
+<text x="460" y="636.3" font-size="16" font-weight="700" fill="#ffffff" textLength="44.6">Mitski</text>
+<text x="460" y="658.6" font-size="14" fill="#b3b3b3" textLength="34.6">Artist</text>
+<text x="647.5" y="645.9" font-size="12" font-weight="700" fill="#1ed760" textLength="12.5">▲</text>
+<text x="662.9" y="645.9" font-size="12" font-weight="700" fill="#1ed760" textLength="5.1">1</text>
+<rect x="716" y="325.7" width="352" height="752" rx="8" fill="#1f1f1f"/>
+<text x="740" y="371.6" font-size="24" font-weight="800" fill="#ffffff" textLength="107.8">Top songs</text>
+<text x="743.1" y="447.5" font-size="28" font-weight="800" fill="#ffffff" style="font-variant-numeric:tabular-nums" textLength="17.8">1</text>
+<rect x="776" y="401.7" width="72" height="72" rx="4" fill="#9e532e"/>
+<text x="860" y="434.2" font-size="20" font-weight="700" fill="#ffffff" textLength="120.1">Song by FK…</text>
+<text x="860" y="457.6" font-size="14" fill="#b3b3b3" textLength="63.3">FKA twigs</text>
+<text x="1023.5" y="441.9" font-size="12" font-weight="700" fill="#1ed760" textLength="12.5">▲</text>
+<text x="1038.9" y="441.9" font-size="12" font-weight="700" fill="#1ed760" textLength="5.1">1</text>
+<text x="745.6" y="520.7" font-size="20" font-weight="800" fill="#b3b3b3" style="font-variant-numeric:tabular-nums" textLength="12.7">2</text>
+<rect x="776" y="489.7" width="48" height="48" rx="4" fill="#9e532e"/>
+<text x="836" y="508.3" font-size="16" font-weight="700" fill="#ffffff" textLength="156.3">Song by Frank Ocean</text>
+<text x="836" y="530.6" font-size="14" fill="#b3b3b3" textLength="78.4">Frank Ocean</text>
+<text x="1023.5" y="517.9" font-size="12" font-weight="700" fill="#f3727f" textLength="12.6">▼</text>
+<text x="1038.9" y="517.9" font-size="12" font-weight="700" fill="#f3727f" textLength="5.1">1</text>
+<text x="745.6" y="584.7" font-size="20" font-weight="800" fill="#b3b3b3" style="font-variant-numeric:tabular-nums" textLength="12.7">3</text>
+<rect x="776" y="553.7" width="48" height="48" rx="4" fill="#9e532e"/>
+<text x="836" y="572.3" font-size="16" font-weight="700" fill="#ffffff" textLength="148.6">Song by Fred again..</text>
+<text x="836" y="594.6" font-size="14" fill="#b3b3b3" textLength="70.9">Fred again..</text>
+<text x="1037.4" y="581.9" font-size="12" font-weight="700" fill="#8a8a8a" textLength="6.6">–</text>
+<text x="745.6" y="648.7" font-size="20" font-weight="800" fill="#b3b3b3" style="font-variant-numeric:tabular-nums" textLength="12.7">4</text>
+<rect x="776" y="617.7" width="48" height="48" rx="4" fill="#9e532e"/>
+<text x="836" y="636.3" font-size="16" font-weight="700" fill="#ffffff" textLength="108.3">Song by Mitski</text>
+<text x="836" y="658.6" font-size="14" fill="#b3b3b3" textLength="37">Mitski</text>
+<text x="1014.4" y="645.9" font-size="12" font-weight="700" fill="#ffa42b" textLength="29.6">NEW</text></svg>
