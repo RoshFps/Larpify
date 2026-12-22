@@ -8,7 +8,7 @@
 // Needs the same Upstash Redis store as sync.
 
 import { MAX_SHARE_BYTES, makeCode, normaliseCode, parseSharedRecap } from '../src/friends/shape.js';
-import { guarded, json, redis, spotifyUserId, storageConfigured } from './_shared.js';
+import { guarded, json, readRequestBodyLimited, RequestBodyTooLargeError, redis, spotifyUserId, storageConfigured } from './_shared.js';
 
 const MAX_LOOKUPS_PER_HOUR = 30;
 const recapKey = (id: string) => `larpify:recap:${id}`;
@@ -63,8 +63,13 @@ async function handle(request: Request): Promise<Response> {
   }
 
   if (request.method === 'PUT') {
-    const raw = await request.text();
-    if (raw.length > MAX_SHARE_BYTES) return json({ error: 'Too large.' }, 413);
+    let raw: string;
+    try {
+      raw = await readRequestBodyLimited(request, MAX_SHARE_BYTES);
+    } catch (error) {
+      if (error instanceof RequestBodyTooLargeError) return json({ error: 'Too large.' }, 413);
+      return json({ error: 'Invalid request body.' }, 400);
+    }
     let recap;
     try {
       recap = parseSharedRecap(JSON.parse(raw), Date.now());
