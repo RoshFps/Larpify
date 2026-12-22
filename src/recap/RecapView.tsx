@@ -8,6 +8,7 @@ import type { SourceItem } from '../settings/useSettings';
 import { movement, type Prediction } from './predict';
 import { catchUp } from './catchUp';
 import { RecapChart } from './RecapChart';
+import { savePoster } from './poster';
 import { readJson, writeJson } from '../lib/storage';
 import { useRecap, type Recap } from './useRecap';
 
@@ -66,6 +67,7 @@ function RecapContent({ recap, onTargetArtist }: { recap: Recap } & RecapViewPro
         <span className="live-dot" aria-hidden="true" /> Updated once a day · last at {updated}
         {recap.previous ? ' · arrows show changes since your last visit' : ''}
       </p>
+      <SaveImage recap={recap} />
 
       <div className="recap-grid">
         <TopList
@@ -89,6 +91,29 @@ function RecapContent({ recap, onTargetArtist }: { recap: Recap } & RecapViewPro
       <TargetArtist artists={recap.artists} onTargetArtist={onTargetArtist} />
       <AutopilotContribution />
     </>
+  );
+}
+
+function SaveImage({ recap }: { recap: Recap }) {
+  const [status, setStatus] = useState<'idle' | 'busy' | 'failed'>('idle');
+  const save = async () => {
+    setStatus('busy');
+    try {
+      await savePoster(recap, new Date().getFullYear());
+      setStatus('idle');
+    } catch {
+      setStatus('failed');
+    }
+  };
+  return (
+    <div className="save-image">
+      <button className="btn btn--outline" disabled={status === 'busy'} onClick={() => void save()}>
+        {status === 'busy' ? 'Making your picture…' : 'Save as image'}
+      </button>
+      <span className="setting__hint" role="status">
+        {status === 'failed' ? 'This browser couldn’t make the picture.' : 'Made on your device. Nothing is uploaded.'}
+      </span>
+    </div>
   );
 }
 
