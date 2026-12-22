@@ -14,6 +14,7 @@ A fun project for a few friends.
 - **Playlist mode**: shuffle one of your playlists.
 - **Artist mode**: pick up to 5 artists and get a shuffled, interleaved mix of only their songs.
 - **Recap prediction**: a guess at your year-end top 10 artists and songs, refreshed once a day, with rank changes, your #1 over the last 4 weeks, 3 months and 6 months, a chart of where each artist's score comes from, and a predictor for how many minutes a day it would take to make a new artist or song your #1.
+- **Save your Recap as an image**: one tap makes a picture of your predicted #1 and top 5 artists and songs. It's drawn on your device and nothing is uploaded.
 - Spotify-style interface that works on desktop and phone, with a player bar you can control.
 - **Sync across devices**: log in on your phone and computer with the same Spotify account and your settings stay in step within seconds. Only one device's autopilot plays at a time.
 - **Compare with friends**: turn on "Share my Recap" to get a 6-character code. A friend types it in to see a match %, the artists and songs you share and each other's #1s. Only names and ranks are shared (never emails or tokens), looking up codes is rate limited, and stopping sharing deletes your data. Needs the Upstash store.
@@ -27,6 +28,12 @@ Taken with sample data (`npm run screenshots` regenerates them).
 | Recap prediction | Artist mode |
 | --- | --- |
 | ![Predicted top artists and songs with rank changes, and a chart of each artist's score by period](docs/screenshots/recap.png) | ![Searching artists and picking two for artist mode](docs/screenshots/artists.png) |
+
+The picture from **Save as image**, next to the button that makes it:
+
+| Save as image | The saved picture |
+| --- | --- |
+| ![Recap page with the Save as image button](docs/screenshots/save-image.svg) | ![Saved picture with a predicted number one artist, top 5 artists and top 5 songs](docs/screenshots/recap-image.svg) |
 
 | Login | On a phone | Recap on a phone |
 | --- | --- | --- |
