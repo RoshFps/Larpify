@@ -1,3 +1,4 @@
+import { stat } from 'node:fs/promises';
 import { expect, test, type Page } from '@playwright/test';
 import { DEVICE_ID, mockAccessForm, mockFriends, mockSpotify, mockSyncServer, playingOn, signIn, type FriendsStore, type World } from './mockSpotify';
 
@@ -183,6 +184,30 @@ test('recap predicts a top 10 and can target an artist with autopilot', async ({
   const settings = await page.evaluate(() => JSON.parse(localStorage.getItem('larpify.settings')!));
   expect(settings.source).toBe('artists');
   expect(settings.artists.map((a: { name: string }) => a.name)).toEqual(['Arca']);
+  expect(errors).toEqual([]);
+});
+
+test('recap can be saved as an image without uploading anything', async ({ page, context }) => {
+  const errors = collectErrors(page);
+  // Phones that can share files open the share sheet instead; this covers the download.
+  await page.addInitScript(() => Object.defineProperty(navigator, 'canShare', { value: () => false }));
+  await mockSpotify(context, { playback: null, lastPlayRequest: null });
+  await signIn(context, playlistSettings);
+  await page.goto('/');
+  await openNav(page, 'Recap');
+  await page.getByRole('region', { name: 'Top artists' }).waitFor();
+  const uploads: string[] = [];
+  page.on('request', (request) => {
+    if (request.method() !== 'GET') uploads.push(request.url());
+  });
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'Save as image' }).click(),
+  ]);
+  expect(download.suggestedFilename()).toBe(`larpify-recap-${new Date().getFullYear()}.png`);
+  const { size } = await stat(await download.path());
+  expect(size).toBeGreaterThan(20_000);
+  expect(uploads).toEqual([]);
   expect(errors).toEqual([]);
 });
 
