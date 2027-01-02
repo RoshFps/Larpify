@@ -46,7 +46,7 @@ You need Node 22+ and Spotify Premium (the browser player requires it).
 1. Go to the [Spotify developer dashboard](https://developer.spotify.com/dashboard) and create an app.
    - Under **Which API/SDKs are you planning to use**, tick **Web API** and **Web Playback SDK**.
    - Add the Redirect URIs `http://127.0.0.1:5173/` (local) and your Vercel URL, e.g. `https://larpify.vercel.app/`. They must match exactly, including the trailing slash.
-   - Under **User Management**, add the Spotify email of every friend who will use it. Apps in development mode only work for listed users (Spotify allows up to 25). Friends can also ask from the app; see [Friend access requests](#friend-access-requests).
+   - Under **User Management**, add the Spotify email of every friend who will use it. Personal apps only work for you and up to 5 people on this list (Spotify lowered it from 25 in 2026), and you, the app owner, need Spotify Premium. Friends can also ask from the app; see [Friend access requests](#friend-access-requests).
 2. Copy the env file and paste in your **Client ID** (never the client secret, which Larpify doesn't use):
    ```sh
    cp .env.example .env.local
